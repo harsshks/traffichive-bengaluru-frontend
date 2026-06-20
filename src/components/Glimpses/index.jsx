@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import './styles.css';
-import glimpse1 from '../../assets/glimpse1.png';
-import glimpse2 from '../../assets/glimpse2.png';
-import glimpse3 from '../../assets/glimpse3.png';
+import glimpse1 from '../../assets/glimpse1.jpg';
+import glimpse2 from '../../assets/glimpse2 (1).png';
+import glimpse3 from '../../assets/glimpse3 (1).png';
 import glimpse4 from '../../assets/glimpse4.png';
 
 const images = [glimpse1, glimpse2, glimpse3, glimpse4];

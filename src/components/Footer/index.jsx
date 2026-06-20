@@ -36,7 +36,7 @@ const Footer = () => {
       </div>
 
       <div className="footer-bottom">
-        <p>© 2024 Traffic Hive. All rights reserved.</p>
+        <p>© 2026 Traffic Hive. All rights reserved.</p>
       </div>
     </footer>
   );
