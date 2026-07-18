@@ -1,4 +1,4 @@
-# 🚦 TrafficHive — Frontend
+# 🚦 TrafficHive 
 
 A modern, responsive **React** web application for real-time traffic violation detection and analysis in Bengaluru. Built with **Vite** and powered by AI-driven computer vision.
 
